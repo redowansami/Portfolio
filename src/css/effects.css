@@ -1,0 +1,8 @@
+/* Fades the edges of the Hero desk scene into the page background,
+   so it blends in instead of sitting in a hard rectangle */
+.hero-art-fade {
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 38%),
+    linear-gradient(to bottom, transparent 0%, #000 14%, #000 82%, transparent 100%);
+  mask-composite: intersect;
+}
